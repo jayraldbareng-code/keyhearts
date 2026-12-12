@@ -1,0 +1,101 @@
+/* page background */
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-image: url("../images/bgpink.png");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    background-color: #f5c3c3;
+}
+/* logo section */
+.logo-box {
+  margin-top: 100px;
+  margin-bottom: 40px;
+}
+
+.logo-box svg {
+  width: 140px;
+  height: 125px;
+}
+
+.logo-text {
+  font-size: 50px;
+  font-weight: bold;
+  margin-left: 15px;
+  color: #1a1a1a;
+}
+
+/* login box */
+.login-box {
+  background-color: white;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #dddddd;
+}
+
+.login-box label {
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.login-box input {
+  font-size: 13px;
+}
+
+/* login button */
+.login-btn {
+  background-color: #2b2b2b;
+  color: white;
+  width: 100%;
+  font-size: 14px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+}
+
+.login-btn:hover {
+  background-color: black;
+  color: white;
+}
+
+/* forgot password link */
+.forgot-link {
+  font-size: 13px;
+  color: black;
+}
+
+/* error text under the inputs */
+.error-text {
+  color: red;
+  font-size: 12px;
+  min-height: 18px;
+  margin: 3px 0 8px 0;
+}
+
+/* success message */
+.message {
+  font-size: 13px;
+  color: green;
+  margin-bottom: 10px;
+}
+
+/* popup */
+.modal-title {
+  font-size: 18px;
+}
+
+/* phone screens */
+@media (max-width: 576px) {
+  .logo-box {
+    margin-top: 40px;
+  }
+
+  .logo-text {
+    font-size: 35px;
+    display: block;
+    margin-left: 0;
+    margin-top: 10px;
+  }
+}

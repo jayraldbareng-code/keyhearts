@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clients - Admin Dashboard</title>
+  <link href="clients.css" rel="stylesheet">
+</head>
+<body>
+
+  <div class="dashboard-layout">
+
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <!-- Steps up from adminclients/ -> admindashboard/ -> admin/loginadmin.html -->
+        <a href="../../loginadmin.html" class="logout-btn" title="Log Out" aria-label="Log Out">&#x21AA;</a>
+      </div>
+
+      <!-- Circular Admin Photo Slot -->
+      <div class="profile-section">
+        <div class="avatar-slot">
+          <!-- Put your admin avatar image file name in src="" -->
+          <img src="../scared.jpg" alt="Scared">
+        </div>
+        <span class="admin-label">ADMIN</span>
+      </div>
+
+      <!-- Sidebar Navigation -->
+      <nav class="side-nav" aria-label="Dashboard Navigation">
+        <a href="../admindash.html" class="nav-item">
+          <span class="nav-icon-slot">&#128241;</span>
+          <span class="nav-text">Dashboard</span>
+          <span class="nav-arrow" aria-hidden="true">&#9656;</span>
+        </a>
+
+        <a href="clients.html" class="nav-item active">
+          <span class="nav-icon-slot">&#128100;</span>
+          <span class="nav-text">Clients</span>
+          <span class="nav-arrow" aria-hidden="true">&#9656;</span>
+        </a>
+
+        <a href="../booKings/book.html" class="nav-item">
+          <span class="nav-icon-slot">&#128278;</span>
+          <span class="nav-text">Bookings</span>
+          <span class="nav-arrow" aria-hidden="true">&#9656;</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Right Main Panel -->
+    <main class="main-content">
+
+      <!-- Clients Header Pill -->
+      <section class="header-row" aria-label="Clients Header">
+        <div class="clients-pill">
+          <span class="pill-icon" aria-hidden="true">&#128100;</span>
+          <h1 class="pill-title">CLIENTS</h1>
+        </div>
+      </section>
+
+      <!-- Clients Table -->
+      <section class="table-section" aria-label="Registered Clients">
+        <div class="table-wrapper">
+          <table class="clients-table">
+            <thead>
+              <tr>
+                <th>Client ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone Number</th>
+                <th>Date Registered</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="client-id">01</td>
+                <td>Kiel Guevarra</td>
+                <td>kbggg@gmail.com</td>
+                <td>09369534273</td>
+                <td>01 / 13 / 2023</td>
+              </tr>
+              <tr>
+                <td class="client-id">02</td>
+                <td>James Mercado</td>
+                <td>mattchu@gmail.com</td>
+                <td>09258423162</td>
+                <td>05 / 28 / 2023</td>
+              </tr>
+              <tr>
+                <td class="client-id">03</td>
+                <td>Arjen Baluyot</td>
+                <td>lowiesz@gmail.com</td>
+                <td>09147316051</td>
+                <td>10 / 15 / 2023</td>
+              </tr>
+              <tr>
+                <td class="client-id">04</td>
+                <td>Mark Ramirez</td>
+                <td>rnkshm@gmail.com</td>
+                <td>09470645384</td>
+                <td>04 / 12 / 2024</td>
+              </tr>
+              <tr>
+                <td class="client-id">05</td>
+                <td>Jayrald Bareng</td>
+                <td>jayrald@gmail.com</td>
+                <td>09481756495</td>
+                <td>09 / 29 / 2024</td>
+              </tr>
+              <tr>
+                <td class="client-id">06</td>
+                <td>Prince Benitez</td>
+                <td>daisuke@gmail.com</td>
+                <td>09259426847</td>
+                <td>07 / 22 / 2025</td>
+              </tr>
+              <tr>
+                <td class="client-id">07</td>
+                <td>Chan Chan</td>
+                <td>channn@gmail.com</td>
+                <td>09726582658</td>
+                <td>08 / 07 / 2025</td>
+              </tr>
+              <tr>
+                <td class="client-id">08</td>
+                <td>Renz Borromeo</td>
+                <td>ririon@gmail.com</td>
+                <td>09845617250</td>
+                <td>12 / 03 / 2025</td>
+              </tr>
+              <tr>
+                <td class="client-id">09</td>
+                <td>Jose Salamat</td>
+                <td>lunes@gmail.com</td>
+                <td>09284926461</td>
+                <td>07 / 19 / 2026</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>

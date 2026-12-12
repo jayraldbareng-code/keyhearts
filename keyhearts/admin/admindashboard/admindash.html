@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link href="admindash.css" rel="stylesheet">
+</head>
+<body>
+
+  <div class="dashboard-layout">
+
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <a href="../loginadmin.html" class="logout-btn" title="Log Out" aria-label="Log Out">&#x21AA;</a>
+      </div>
+
+      <!-- Circular Admin Photo Slot -->
+      <div class="profile-section">
+        <div class="avatar-slot">
+          <!-- Put your admin avatar image file name in src="" -->
+          <img src="scared.jpg" alt="Scared">
+        </div>
+        <span class="admin-label">ADMIN</span>
+      </div>
+
+      <!-- Sidebar Navigation -->
+      <nav class="side-nav" aria-label="Dashboard Navigation">
+        <a href="admindash.html" class="nav-item active">
+          <span class="nav-icon-slot">&#128241;</span>
+          <span class="nav-text">Dashboard</span>
+          <span class="nav-arrow" aria-hidden="true">&#9656;</span>
+        </a>
+
+        <a href="adminclients/clients.html" class="nav-item">
+          <span class="nav-icon-slot">&#128100;</span>
+          <span class="nav-text">Clients</span>
+          <span class="nav-arrow" aria-hidden="true">&#9656;</span>
+        </a>
+
+        <a href="booKings/book.html" class="nav-item">
+          <span class="nav-icon-slot">&#128278;</span>
+          <span class="nav-text">Bookings</span>
+          <span class="nav-arrow" aria-hidden="true">&#9656;</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Right Main Panel -->
+    <main class="main-content">
+
+      <!-- Top Stat Cards -->
+      <section class="stats-row" aria-label="Summary Statistics">
+        <div class="stat-card">
+          <h2 class="stat-title">Total Clients</h2>
+          <div class="stat-value-row">
+            <span class="stat-icon-slot">&#128100;</span>
+            <span class="stat-number">1,000</span>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <h2 class="stat-title">Total Bookings</h2>
+          <div class="stat-value-row">
+            <span class="stat-icon-slot">&#128278;</span>
+            <span class="stat-number">1,000</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bookings Table -->
+      <section class="table-section" aria-label="Recent Bookings">
+        <div class="table-wrapper">
+          <table class="bookings-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Booking Number</th>
+                <th>Package</th>
+                <th>Status</th>
+                <th>Wedding Date</th>
+                <th>Tools</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Kiel Guevarra</td>
+                <td>01</td>
+                <td>Classic &amp; Elegant</td>
+                <td>Completed</td>
+                <td>06 / 07 / 2023</td>
+                <td class="tools-cell">
+                  <a href="" class="tool-btn" title="Edit Booking" aria-label="Edit Booking">&#9998;</a>
+                  <a href="" class="tool-btn" title="View Booking" aria-label="View Booking">&#128065;</a>
+                </td>
+              </tr>
+              <tr>
+                <td>James Mercado</td>
+                <td>02</td>
+                <td>Classic &amp; Elegant</td>
+                <td>Cancelled</td>
+                <td>09 / 11 / 2023</td>
+                <td class="tools-cell">
+                  <a href="" class="tool-btn" title="Edit Booking" aria-label="Edit Booking">&#9998;</a>
+                  <a href="" class="tool-btn" title="View Booking" aria-label="View Booking">&#128065;</a>
+                </td>
+              </tr>
+              <tr>
+                <td>Arjen Baluyot</td>
+                <td>03</td>
+                <td>Dreamy &amp; Elite</td>
+                <td>Completed</td>
+                <td>04 / 20 / 2024</td>
+                <td class="tools-cell">
+                  <a href="" class="tool-btn" title="Edit Booking" aria-label="Edit Booking">&#9998;</a>
+                  <a href="" class="tool-btn" title="View Booking" aria-label="View Booking">&#128065;</a>
+                </td>
+              </tr>
+              <tr>
+                <td>Mark Ramirez</td>
+                <td>04</td>
+                <td>Premium &amp; Luxury</td>
+                <td>Completed</td>
+                <td>12 / 25 / 2024</td>
+                <td class="tools-cell">
+                  <a href="" class="tool-btn" title="Edit Booking" aria-label="Edit Booking">&#9998;</a>
+                  <a href="" class="tool-btn" title="View Booking" aria-label="View Booking">&#128065;</a>
+                </td>
+              </tr>
+              <tr>
+                <td>Jayrald Bareng</td>
+                <td>05</td>
+                <td>Classic &amp; Elegant</td>
+                <td>Completed</td>
+                <td>03 / 17 / 2025</td>
+                <td class="tools-cell">
+                  <a href="" class="tool-btn" title="Edit Booking" aria-label="Edit Booking">&#9998;</a>
+                  <a href="" class="tool-btn" title="View Booking" aria-label="View Booking">&#128065;</a>
+                </td>
+              </tr>
+              <tr>
+                <td>Prince Benitez</td>
+                <td>06</td>
+                <td>Premium &amp; Luxury</td>
+                <td>Cancelled</td>
+                <td>01 / 01 / 2026</td>
+                <td class="tools-cell">
+                  <a href="" class="tool-btn" title="Edit Booking" aria-label="Edit Booking">&#9998;</a>
+                  <a href="" class="tool-btn" title="View Booking" aria-label="View Booking">&#128065;</a>
+                </td>
+              </tr>
+              <tr>
+                <td>Chan Chan</td>
+                <td>07</td>
+                <td>Dreamy &amp; Elite</td>
+                <td>Cancelled</td>
+                <td>04 / 27 / 2026</td>
+                <td class="tools-cell">
+                  <a href="" class="tool-btn" title="Edit Booking" aria-label="Edit Booking">&#9998;</a>
+                  <a href="" class="tool-btn" title="View Booking" aria-label="View Booking">&#128065;</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
