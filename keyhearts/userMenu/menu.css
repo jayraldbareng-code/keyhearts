@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f7ece8;
+  color: #2f2a28;
+  min-height: 100vh;
+}
+
+.menu-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Top Pink Header */
+.top-bar {
+  background-color: #f4c2c6;
+  padding: 16px 28px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.back-btn {
+  text-decoration: none;
+  font-size: 28px;
+  line-height: 1;
+  color: #262022;
+  padding: 4px 10px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  z-index: 5;
+}
+
+.back-btn:hover {
+  background-color: rgba(0, 0, 0, 0.06);
+  transform: translateX(-2px);
+}
+
+.page-title {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: clamp(18px, 3vw, 34px);
+  font-weight: 400;
+  letter-spacing: 3px;
+  color: #77636b;
+  white-space: nowrap;
+}
+
+/* Main Cream Body */
+.page-body {
+  flex: 1;
+  padding: 36px 40px 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 2x3 Menu Grid */
+.menu-grid {
+  width: 100%;
+  max-width: 1040px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 68px;
+}
+
+/* Clickable Menu Card */
+.menu-card {
+  position: relative;
+  display: block;
+  text-decoration: none;
+  border-radius: 14px;
+  overflow: hidden;
+  height: 155px;
+  background-color: #e8e0da;
+  border: 1px dashed #b9afa4;
+  box-shadow: 0 6px 14px rgba(48, 32, 74, 0.12);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 22px rgba(48, 32, 74, 0.22);
+  border-color: #8c6ec9;
+}
+
+/* Bottom Gradient for White Category Text readability */
+.menu-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.0) 0%,
+    rgba(0, 0, 0, 0.15) 50%,
+    rgba(0, 0, 0, 0.6) 100%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Image Area Container */
+.menu-photo-slot {
+  width: 100%;
+  height: 100%;
+  background-color: #ece6e1;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+/* Image Sizing Fix - ensures images fit properly without breaking */
+.menu-photo-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.menu-card:hover .menu-photo-slot img {
+  transform: scale(1.05);
+}
+
+/* Category Title Overlay */
+.menu-label {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  z-index: 2;
+  font-size: clamp(16px, 2vw, 22px);
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+  white-space: nowrap;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 768px) {
+  .menu-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    gap: 20px;
+  }
+
+  .page-body {
+    padding: 24px 16px;
+  }
+
+  .page-title {
+    letter-spacing: 1.5px;
+  }
+}

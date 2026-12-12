@@ -1,0 +1,91 @@
+/* page background */
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-image: url("../images/bgpink.png");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    background-color: #f5c3c3;
+}
+
+/* white register box */
+.register-box {
+  background-color: white;
+  padding: 30px;
+  border-radius: 6px;
+  margin-top: 130px;
+  border: 1px solid #dddddd;
+}
+
+/* top part with title and logo */
+.header-row {
+  margin-bottom: 25px;
+}
+
+.register-title {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* labels and inputs */
+.register-box label {
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.register-box input {
+  font-size: 12px;
+}
+
+/* error text under the inputs */
+.error-text {
+  color: red;
+  font-size: 11px;
+  min-height: 18px;
+  margin: 3px 0 6px 0;
+}
+
+/* success message */
+.message {
+  font-size: 13px;
+  color: green;
+  margin-bottom: 10px;
+}
+
+/* register button */
+.register-btn {
+  background-color: #2b2b2b;
+  color: white;
+  font-size: 13px;
+  padding: 6px 16px;
+  margin-top: 10px;
+}
+
+.register-btn:hover {
+  background-color: black;
+  color: white;
+}
+
+/* phone screens */
+@media (max-width: 576px) {
+  body {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .register-box {
+    padding: 20px;
+  }
+
+  .register-title {
+    font-size: 30px;
+  }
+
+  .register-btn {
+    width: 100%;
+  }
+}

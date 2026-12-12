@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mode of Payment</title>
+  <link href="payOpt.css" rel="stylesheet">
+</head>
+<body>
+
+  <div class="payment-page">
+
+    <!-- Top Header Bar -->
+    <header class="top-bar">
+      <a href="../user/dashboard.html" class="back-btn" title="Back to Dashboard" aria-label="Back to Dashboard">&#8592;</a>
+      <h1 class="page-title">MODE OF PAYMENT</h1>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="page-body">
+      <div class="lavender-panel">
+
+        <div class="payment-grid">
+
+          <!-- 1. BDO UNIBANK -->
+          <div class="payment-column">
+            <p class="scan-heading">SCAN TO PAY FOR:</p>
+            <div class="provider-badge bdo-badge">
+              <span class="bdo-logo">BDO</span>
+              <span class="bdo-sub">Unibank</span>
+            </div>
+            <a href="" class="qr-card" aria-label="BDO Unibank QR Payment">
+              <div class="qr-inner-frame">
+                <div class="qr-photo-slot"></div>
+                <span class="qr-footer-text">Mr &amp; Mrs</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- 2. SEABANK -->
+          <div class="payment-column">
+            <p class="scan-heading">SCAN TO PAY FOR:</p>
+            <div class="provider-badge seabank-badge">
+              <span class="seabank-mark">S</span>
+              <span class="seabank-name">SeaBank</span>
+            </div>
+            <a href="" class="qr-card" aria-label="SeaBank QR Payment">
+              <div class="qr-inner-frame">
+                <div class="qr-photo-slot"></div>
+                <span class="qr-footer-text">Mr &amp; Mrs</span>
+              </div>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+</body>
+</html>
